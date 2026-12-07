@@ -89,19 +89,12 @@ builds the installers (see [docs/releasing.md](docs/releasing.md)).
 
 ## Code signing policy
 
-Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by
-[SignPath Foundation](https://signpath.org).
+The Windows releases are **not code signed** at the moment, so Windows SmartScreen may warn when you
+run the installer. Download it only from the
+[releases page](https://github.com/vanillaiice/rebar-studio/releases).
 
-The Windows releases are signed: the installer, the portable executable and the `Rebar Studio.exe`
-they install. Only files built from this repository are signed; the Electron and Chromium libraries
-shipped next to the app keep their own signatures. Each signed file is built by the
-[Release workflow](.github/workflows/release.yml) from a tagged commit of this repository, on
-GitHub-hosted runners, and every signing request is approved by hand.
-
-Team roles:
-
-- Committers and reviewers: [vanillaiice](https://github.com/vanillaiice)
-- Approvers: [vanillaiice](https://github.com/vanillaiice)
+The release workflow can sign the Windows build once a signing certificate is set up (see
+[docs/releasing.md](docs/releasing.md)); this section will describe the signing policy then.
 
 ### Privacy
 
